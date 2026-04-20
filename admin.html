@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MISBA | Admin Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="about.html"
+<link href="index.html"
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-primary": "#ffffff",
+                      "surface": "#f9f9f9",
+                      "tertiary-fixed": "#dfe0ff",
+                      "secondary": "#755b00",
+                      "on-secondary-fixed": "#241a00",
+                      "primary": "#570000",
+                      "background": "#f9f9f9",
+                      "surface-tint": "#b22b1d",
+                      "inverse-on-surface": "#f1f1f1",
+                      "surface-container": "#eeeeee",
+                      "tertiary": "#00137f",
+                      "on-error": "#ffffff",
+                      "on-surface": "#1a1c1c",
+                      "surface-variant": "#e2e2e2",
+                      "tertiary-container": "#0021b9",
+                      "tertiary-fixed-dim": "#bcc2ff",
+                      "on-surface-variant": "#5a413d",
+                      "surface-container-low": "#f3f3f3",
+                      "on-tertiary": "#ffffff",
+                      "inverse-primary": "#ffb4a8",
+                      "surface-container-highest": "#e2e2e2",
+                      "surface-container-lowest": "#ffffff",
+                      "on-tertiary-fixed-variant": "#1830c2",
+                      "error-container": "#ffdad6",
+                      "surface-bright": "#f9f9f9",
+                      "on-primary-fixed-variant": "#8f0f07",
+                      "on-tertiary-container": "#94a0ff",
+                      "on-tertiary-fixed": "#000c61",
+                      "primary-fixed": "#ffdad4",
+                      "secondary-fixed-dim": "#f2c025",
+                      "on-secondary": "#ffffff",
+                      "primary-fixed-dim": "#ffb4a8",
+                      "on-background": "#1a1c1c",
+                      "outline": "#8e706c",
+                      "error": "#ba1a1a",
+                      "on-secondary-container": "#705600",
+                      "secondary-fixed": "#ffdf92",
+                      "on-error-container": "#93000a",
+                      "primary-container": "#800000",
+                      "on-primary-container": "#ff8371",
+                      "secondary-container": "#fecb32",
+                      "on-primary-fixed": "#410000",
+                      "on-secondary-fixed-variant": "#594400",
+                      "outline-variant": "#e2bfb9",
+                      "surface-dim": "#dadada",
+                      "surface-container-high": "#e8e8e8",
+                      "inverse-surface": "#2f3131"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "fontFamily": {
+                      "headline": ["Manrope"],
+                      "body": ["Inter"],
+                      "label": ["Inter"]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Manrope', sans-serif; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface">
+<!-- TopNavBar - Rendered for Admin Shell -->
+<header class="bg-white/70 dark:bg-zinc-950/70 backdrop-blur-md rounded-full mt-4 mx-auto max-w-7xl shadow-[0_40px_40px_rgba(87,0,0,0.06)] flex justify-between items-center w-full px-8 py-4 sticky top-4 z-50">
+<div class="flex items-center gap-4">
+<span class="text-2xl font-black text-red-900 dark:text-red-500 tracking-tighter">MISBA</span>
+<div class="h-6 w-[1px] bg-outline-variant/30 hidden md:block"></div>
+<span class="text-xs font-headline uppercase tracking-[0.2em] text-zinc-400 hidden md:block">Admin Console</span>
+</div>
+<nav class="hidden md:flex items-center space-x-8">
+<a class="text-red-900 dark:text-red-500 border-b-2 border-yellow-500 pb-1 font-manrope tracking-tight font-bold transition-colors" href="#">Home</a>
+<a class="text-zinc-600 dark:text-zinc-400 font-medium font-manrope tracking-tight hover:text-red-800 dark:hover:text-red-400 transition-colors" href="#">Events</a>
+<a class="text-zinc-600 dark:text-zinc-400 font-medium font-manrope tracking-tight hover:text-red-800 dark:hover:text-red-400 transition-colors" href="#">Showcase</a>
+<a class="text-zinc-600 dark:text-zinc-400 font-medium font-manrope tracking-tight hover:text-red-800 dark:hover:text-red-400 transition-colors" href="#">Leadership</a>
+</nav>
+<div class="flex items-center gap-3">
+<button class="bg-primary hover:bg-primary-container text-on-primary px-6 py-2 rounded-full font-bold text-sm transition-all duration-200 active:scale-95">Log Out</button>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-6 py-12 lg:py-20">
+<!-- Dashboard Header -->
+<div class="mb-12 flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div>
+<span class="text-xs font-bold tracking-[0.15em] text-secondary uppercase bg-secondary-container/30 px-3 py-1 rounded-full mb-4 inline-block">Executive Access</span>
+<h1 class="text-5xl font-extrabold tracking-tighter text-on-surface leading-none">Dashboard <span class="text-primary">Overview</span></h1>
+<p class="mt-4 text-zinc-500 max-w-lg font-medium">Welcome back, Admin. Maintain the digital presence of the Management Information Systems Business Association.</p>
+</div>
+<div class="flex gap-4">
+<button class="flex items-center gap-2 bg-surface-container-highest px-6 py-3 rounded-xl font-bold text-sm hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-sm">download</span>
+                    Export Data
+                </button>
+</div>
+</div>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Events Module (Large) -->
+<section class="md:col-span-8 bg-surface-container-lowest rounded-xl p-8 shadow-[0_20px_40px_rgba(87,0,0,0.03)] border border-outline-variant/10">
+<div class="flex items-center justify-between mb-8">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-xl bg-primary-container flex items-center justify-center text-on-primary-container">
+<span class="material-symbols-outlined">event</span>
+</div>
+<div>
+<h2 class="text-xl font-bold tracking-tight">Active Events</h2>
+<p class="text-xs text-zinc-400 font-medium uppercase tracking-wider">Manage upcoming calendar</p>
+</div>
+</div>
+<button class="bg-secondary-container text-on-secondary-container px-5 py-2 rounded-full font-bold text-sm hover:scale-105 transition-transform flex items-center gap-2">
+<span class="material-symbols-outlined text-lg">add</span>
+                        New Event
+                    </button>
+</div>
+<div class="space-y-4">
+<!-- Event Item -->
+<div class="flex items-center justify-between p-4 bg-surface-container-low rounded-xl border border-transparent hover:border-outline-variant/20 transition-all group">
+<div class="flex items-center gap-6">
+<div class="flex flex-col items-center justify-center bg-white w-14 h-14 rounded-lg shadow-sm border border-outline-variant/10">
+<span class="text-[10px] font-bold text-primary uppercase">Nov</span>
+<span class="text-lg font-black leading-none">12</span>
+</div>
+<div>
+<h3 class="font-bold text-on-surface">Tech Industry Panel 2024</h3>
+<p class="text-sm text-zinc-500">UMD Kirby Ballroom • 6:00 PM</p>
+</div>
+</div>
+<div class="flex items-center gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-2 hover:bg-white rounded-lg text-zinc-500 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">edit</span>
+</button>
+<button class="p-2 hover:bg-white rounded-lg text-zinc-500 hover:text-error transition-colors">
+<span class="material-symbols-outlined">delete</span>
+</button>
+</div>
+</div>
+<!-- Event Item -->
+<div class="flex items-center justify-between p-4 bg-surface-container-low rounded-xl border border-transparent hover:border-outline-variant/20 transition-all group">
+<div class="flex items-center gap-6">
+<div class="flex flex-col items-center justify-center bg-white w-14 h-14 rounded-lg shadow-sm border border-outline-variant/10">
+<span class="text-[10px] font-bold text-primary uppercase">Dec</span>
+<span class="text-lg font-black leading-none">05</span>
+</div>
+<div>
+<h3 class="font-bold text-on-surface">Data Visualization Workshop</h3>
+<p class="text-sm text-zinc-500">Lab 320 • 4:30 PM</p>
+</div>
+</div>
+<div class="flex items-center gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-2 hover:bg-white rounded-lg text-zinc-500 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">edit</span>
+</button>
+<button class="p-2 hover:bg-white rounded-lg text-zinc-500 hover:text-error transition-colors">
+<span class="material-symbols-outlined">delete</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Quick Stats -->
+<aside class="md:col-span-4 grid grid-cols-1 gap-6">
+<div class="bg-primary p-8 rounded-xl text-on-primary relative overflow-hidden">
+<div class="relative z-10">
+<span class="text-xs font-bold uppercase tracking-widest opacity-60">Total Members</span>
+<div class="text-6xl font-black mt-2 tracking-tighter">142</div>
+<div class="mt-6 flex items-center gap-2 text-sm font-bold bg-white/10 w-fit px-3 py-1 rounded-full">
+<span class="material-symbols-outlined text-sm">trending_up</span>
+                            +12% this month
+                        </div>
+</div>
+<div class="absolute -right-4 -bottom-4 opacity-10">
+<span class="material-symbols-outlined text-[120px]" data-weight="fill">group</span>
+</div>
+</div>
+<div class="bg-secondary-container p-8 rounded-xl text-on-secondary-container">
+<span class="text-xs font-bold uppercase tracking-widest opacity-70">Active Forms</span>
+<div class="text-6xl font-black mt-2 tracking-tighter">03</div>
+<p class="mt-4 text-sm font-medium opacity-80">Pending submissions require review.</p>
+</div>
+</aside>
+<!-- Form Submissions Module -->
+<section class="md:col-span-5 bg-surface-container-lowest rounded-xl p-8 shadow-[0_20px_40px_rgba(87,0,0,0.03)] border border-outline-variant/10">
+<div class="flex items-center gap-4 mb-8">
+<div class="w-12 h-12 rounded-xl bg-tertiary-container flex items-center justify-center text-on-tertiary-container">
+<span class="material-symbols-outlined">inbox</span>
+</div>
+<div>
+<h2 class="text-xl font-bold tracking-tight">Latest Inquiries</h2>
+<p class="text-xs text-zinc-400 font-medium uppercase tracking-wider">Contact &amp; Registration</p>
+</div>
+</div>
+<div class="space-y-6">
+<div class="relative pl-6 border-l-2 border-outline-variant/30">
+<div class="absolute -left-[5px] top-0 w-2 h-2 rounded-full bg-primary"></div>
+<h4 class="text-sm font-bold text-on-surface">New Workshop RSVP</h4>
+<p class="text-xs text-zinc-500 mt-1">"I'd love to join the SQL bootcamp..."</p>
+<span class="text-[10px] font-bold text-zinc-400 uppercase mt-2 block">2 hours ago • Alex J.</span>
+</div>
+<div class="relative pl-6 border-l-2 border-outline-variant/30">
+<div class="absolute -left-[5px] top-0 w-2 h-2 rounded-full bg-outline-variant"></div>
+<h4 class="text-sm font-bold text-on-surface">Sponsorship Interest</h4>
+<p class="text-xs text-zinc-500 mt-1">"Checking in from Target Corp..."</p>
+<span class="text-[10px] font-bold text-zinc-400 uppercase mt-2 block">Yesterday • Sarah M.</span>
+</div>
+<button class="w-full py-3 rounded-xl border border-dashed border-outline text-outline font-bold text-xs uppercase tracking-widest hover:bg-surface-container-low transition-colors">View All Submissions</button>
+</div>
+</section>
+<!-- Leadership Team Module -->
+<section class="md:col-span-7 bg-surface-container-lowest rounded-xl p-8 shadow-[0_20px_40px_rgba(87,0,0,0.03)] border border-outline-variant/10">
+<div class="flex items-center justify-between mb-8">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-xl bg-secondary flex items-center justify-center text-white">
+<span class="material-symbols-outlined">shield_person</span>
+</div>
+<div>
+<h2 class="text-xl font-bold tracking-tight">Leadership Team</h2>
+<p class="text-xs text-zinc-400 font-medium uppercase tracking-wider">E-Board Directory</p>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="flex items-center gap-4 p-3 bg-surface-container-low rounded-xl">
+<img alt="Executive profile" class="w-12 h-12 rounded-full object-cover grayscale" data-alt="Professional headshot of a young male business executive in a suit, clean studio background, neutral lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDe4ubXNkvOUCgjVxWBp1-uHqjQDlXjxqD2O_KzR9H4q2p_zMwxbSHMooYBqf63BuBzFqGaXgzDn8AwG7BXgC2TosPtJHLvsamBUlDbZGcKoo0pHmAfCa7CU9ROiTYQ60Lq8uScnvxQlAo6dTFq5ShbH34DO26S-Lc2ovZNWP0hhxAIQbxOTM7Uv1guwAnqT2dCkx0zhbzKUZXcp-pZFz2eZdsn952S8uq7ZWq5fUYXnpp6qmuZ5ziN-hVslYcwTgO3rbzQUw-2l2Mm"/>
+<div>
+<h4 class="text-sm font-bold">Marcus Chen</h4>
+<p class="text-[10px] font-bold text-primary uppercase tracking-tighter">President</p>
+</div>
+<button class="ml-auto text-zinc-400 hover:text-on-surface">
+<span class="material-symbols-outlined text-lg">more_vert</span>
+</button>
+</div>
+<div class="flex items-center gap-4 p-3 bg-surface-container-low rounded-xl">
+<img alt="Executive profile" class="w-12 h-12 rounded-full object-cover grayscale" data-alt="Professional headshot of a young female executive, soft natural lighting, office background in soft focus" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4ktmra21qjHcFaDMEme07jvYXCilrnHafrsZy_xrmhzDloPjZTCDrFs2ntaH25ssD6e2doNg7310HnIM0UaTFlo7BsOwmsXwSf29BN8186U9yv72HKBxJVzf9lflmJKID8AVze91Lt-dyivJPO3pXBnn8lsijkEjWEhmDhI4Zx96A4AmtIwp-N9ut_fJBtp0ctmocmJgg7UQn2xB9KJdp9AAwxJajXh6kVBy29utwBTq45jl6UzbxiM-nIpaq9AREBRj_0L6O8Wlo"/>
+<div>
+<h4 class="text-sm font-bold">Elena Rodriguez</h4>
+<p class="text-[10px] font-bold text-primary uppercase tracking-tighter">Vice President</p>
+</div>
+<button class="ml-auto text-zinc-400 hover:text-on-surface">
+<span class="material-symbols-outlined text-lg">more_vert</span>
+</button>
+</div>
+<div class="flex items-center gap-4 p-3 bg-surface-container-low rounded-xl">
+<img alt="Executive profile" class="w-12 h-12 rounded-full object-cover grayscale" data-alt="Close-up of a smiling young professional man, high key lighting, academic campus background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhNMVbTg7h-SPgdf-HucAuXwW48Ush4YY7Ealz9gZ2QQ-QHQcu2JcVHdHdRSIDOUAfselMHpalkgef2a7mWnWJ6XqAXmPU7cLCfqzZkA0Zvf-qFuivlYEG_X2xfBdwbqX9xlrmaCxlp-uPyf0tmoJRS2OpMHHftHhiZNPxOdZRlzvH1hibfGhrLVSMhpIz89e3PgrzKdgsYQWAigeOgf42XX3c83_4oNt4aD7_TuJAcsUNdCN3SjncaWSY56se7b-aDq0iKIL1Jp3e"/>
+<div>
+<h4 class="text-sm font-bold">Jordan Smith</h4>
+<p class="text-[10px] font-bold text-primary uppercase tracking-tighter">Treasurer</p>
+</div>
+<button class="ml-auto text-zinc-400 hover:text-on-surface">
+<span class="material-symbols-outlined text-lg">more_vert</span>
+</button>
+</div>
+<div class="flex items-center gap-4 p-3 bg-surface-container-low rounded-xl border-2 border-dashed border-outline-variant/30 justify-center cursor-pointer hover:bg-white transition-colors">
+<span class="material-symbols-outlined text-outline">person_add</span>
+<span class="text-xs font-bold text-outline">Add Member</span>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer - Shell Navigation Component -->
+<footer class="bg-zinc-50 dark:bg-zinc-900 w-full border-t border-zinc-200/15 dark:border-zinc-800/15 py-16 mt-20">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 py-16 w-full max-w-7xl mx-auto">
+<div class="mb-8 md:mb-0">
+<span class="font-manrope font-bold text-red-900 dark:text-red-500 text-xl">MISBA</span>
+<p class="text-zinc-500 dark:text-zinc-400 text-xs mt-2 font-inter tracking-wide">© 2024 MISBA. All rights reserved.</p>
+</div>
+<div class="flex flex-col md:flex-row items-center gap-8">
+<div class="flex gap-6">
+<a class="text-zinc-500 dark:text-zinc-400 text-sm font-inter hover:text-yellow-600 dark:hover:text-yellow-400 transition-colors opacity-80 hover:opacity-100" href="mailto:DuluthMISBA@gmail.com">Email</a>
+<a class="text-zinc-500 dark:text-zinc-400 text-sm font-inter hover:text-yellow-600 dark:hover:text-yellow-400 transition-colors opacity-80 hover:opacity-100" href="#">LinkedIn</a>
+<a class="text-zinc-500 dark:text-zinc-400 text-sm font-inter hover:text-yellow-600 dark:hover:text-yellow-400 transition-colors opacity-80 hover:opacity-100" href="#">Instagram</a>
+</div>
+<div class="h-10 w-[1px] bg-zinc-200 dark:bg-zinc-800 hidden md:block"></div>
+<div class="text-zinc-400 text-[10px] uppercase tracking-widest font-bold">System v2.4.1</div>
+</div>
+</div>
+</footer>
+</body></html>

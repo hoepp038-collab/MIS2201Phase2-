@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MISBA | Management Information Systems &amp; Business Analytics</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary": "#ffffff",
+                    "surface": "#f9f9f9",
+                    "tertiary-fixed": "#dfe0ff",
+                    "secondary": "#755b00",
+                    "on-secondary-fixed": "#241a00",
+                    "primary": "#570000",
+                    "background": "#f9f9f9",
+                    "surface-tint": "#b22b1d",
+                    "inverse-on-surface": "#f1f1f1",
+                    "surface-container": "#eeeeee",
+                    "tertiary": "#00137f",
+                    "on-error": "#ffffff",
+                    "on-surface": "#1a1c1c",
+                    "surface-variant": "#e2e2e2",
+                    "tertiary-container": "#0021b9",
+                    "tertiary-fixed-dim": "#bcc2ff",
+                    "on-surface-variant": "#5a413d",
+                    "surface-container-low": "#f3f3f3",
+                    "on-tertiary": "#ffffff",
+                    "inverse-primary": "#ffb4a8",
+                    "surface-container-highest": "#e2e2e2",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary-fixed-variant": "#1830c2",
+                    "error-container": "#ffdad6",
+                    "surface-bright": "#f9f9f9",
+                    "on-primary-fixed-variant": "#8f0f07",
+                    "on-tertiary-container": "#94a0ff",
+                    "on-tertiary-fixed": "#000c61",
+                    "primary-fixed": "#ffdad4",
+                    "secondary-fixed-dim": "#f2c025",
+                    "on-secondary": "#ffffff",
+                    "primary-fixed-dim": "#ffb4a8",
+                    "on-background": "#1a1c1c",
+                    "outline": "#8e706c",
+                    "error": "#ba1a1a",
+                    "on-secondary-container": "#705600",
+                    "secondary-fixed": "#ffdf92",
+                    "on-error-container": "#93000a",
+                    "primary-container": "#800000",
+                    "on-primary-container": "#ff8371",
+                    "on-primary-fixed": "#410000",
+                    "on-secondary-fixed-variant": "#594400",
+                    "outline-variant": "#e2bfb9",
+                    "surface-dim": "#dadada",
+                    "surface-container-high": "#e8e8e8",
+                    "inverse-surface": "#2f3131"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        }
+      }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .text-editorial {
+            letter-spacing: -0.02em;
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface">
+<!-- TopNavBar -->
+<header class="fixed top-0 left-0 right-0 z-50">
+<nav class="bg-white/70 dark:bg-zinc-950/70 backdrop-blur-md rounded-full mt-4 mx-auto max-w-7xl shadow-[0_40px_40px_rgba(87,0,0,0.06)] flex justify-between items-center w-full px-8 py-4">
+<div class="flex items-center gap-2">
+<span class="text-2xl font-black text-red-900 dark:text-red-500 tracking-tighter font-headline">MISBA</span>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-red-900 dark:text-red-500 border-b-2 border-yellow-500 pb-1 font-headline tracking-tight font-bold transition-colors" href="#">Home</a>
+<a class="text-zinc-600 dark:text-zinc-400 font-medium font-headline tracking-tight hover:text-red-800 dark:hover:text-red-400 transition-colors" href="#">About</a>
+<a class="text-zinc-600 dark:text-zinc-400 font-medium font-headline tracking-tight hover:text-red-800 dark:hover:text-red-400 transition-colors" href="#">Events</a>
+<a class="text-zinc-600 dark:text-zinc-400 font-medium font-headline tracking-tight hover:text-red-800 dark:hover:text-red-400 transition-colors" href="#">Showcase</a>
+<a class="text-zinc-600 dark:text-zinc-400 font-medium font-headline tracking-tight hover:text-red-800 dark:hover:text-red-400 transition-colors" href="#">Leadership</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-zinc-600 dark:text-zinc-400 font-medium hover:text-red-800 transition-colors scale-95 duration-200 ease-in-out px-4 py-2">Contact</button>
+<button class="bg-primary text-on-primary px-6 py-2.5 rounded-full font-bold shadow-lg shadow-primary/10 hover:bg-primary-container transition-all active:scale-95">Join Now</button>
+</div>
+</nav>
+</header>
+<main class="pt-32">
+<!-- Hero Section -->
+<section class="max-w-7xl mx-auto px-6 mb-24">
+<div class="relative rounded-[2.5rem] overflow-hidden bg-primary-container min-h-[600px] flex items-center p-8 md:p-16">
+<div class="absolute inset-0 opacity-20 pointer-events-none" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuChjhtffSkFMTdWMNPjBEvJ6qd3gBmgv__8jjt8K31VVHQcjbCugWerL6be8F43rdotFb1UISser-UQpSJIH4dmYMZyHPmeTbN0JTrT8gx7rws0YEhVXDklNEqSvx-8nnu3jTyB9vbkxhEIsN13rSRri6OxiZakKVx8Ak9ySOWOi-IkNSgX7ND7P2EUzoZ9rBsUa-h9eZrdzfogNSa3giSqCr8pItzPUsA-9ngLTrT-wDwtJ1OFfuexzH42AOL8QBEXodkr-M7I-TME');"></div>
+<div class="absolute right-0 top-0 w-1/2 h-full hidden lg:block overflow-hidden">
+<div class="w-full h-full transform skew-x-12 translate-x-16 bg-cover bg-center" data-alt="Modern high-tech analytics dashboard on multiple screens in a dimly lit professional university computer lab setting" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDVwRAbFWkN6FHNTYHsjTwLS8m0uNxe9m-GGK-6ymooOpY6qUV0RW4niXUHnT5Xvyi704zngzrgFUE1BE-9VSI_trJVKcFcG0bAmPRWaIaZwnIffCc6xL7CdpIBZCB7erAQQDQ0yxWdamjqX_W8spaUtkmDesmYomXcEGc5Yo3oDXa9MR6fpRqIY01wbC-UjA0B6L0EAzldb18soWXS1YT_rjHFUaNaRLAQ6VrXmWRF25o0Yhp8gV720gImHXGfKCsPXb5rZpkXpBoA');">
+</div>
+<div class="absolute inset-0 bg-gradient-to-r from-primary-container via-primary-container/40 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-2xl">
+<div class="inline-block px-4 py-1.5 bg-secondary-container text-on-secondary-fixed rounded-full text-xs font-bold tracking-widest uppercase mb-6">
+                        Bridging Data &amp; Strategy
+                    </div>
+<h1 class="text-5xl md:text-7xl font-headline font-extrabold text-on-primary leading-none text-editorial mb-8">Management Information Systems and <span class="text-secondary-fixed-dim italic">Business Analytics</span> Club.</h1>
+<p class="text-lg md:text-xl text-on-primary-container font-body leading-relaxed mb-10 max-w-xl">
+                        MISBA empowers UMD students to master the intersection of business strategy and technical excellence. Join a community of analytical leaders shaping the data-driven world.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="bg-secondary-container text-on-secondary-fixed px-8 py-4 rounded-xl font-bold text-lg shadow-xl shadow-black/10 hover:brightness-110 transition-all flex items-center justify-center gap-2">
+                            Join MISBA <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<button class="bg-white/10 backdrop-blur-md border border-white/20 text-on-primary px-8 py-4 rounded-xl font-bold text-lg hover:bg-white/20 transition-all">
+                            View Events
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Quick Stats -->
+<section class="max-w-7xl mx-auto px-6 mb-32">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="bg-surface-container-lowest p-10 rounded-[2rem] border border-outline-variant/15 flex flex-col items-center text-center">
+<span class="text-5xl font-headline font-black text-primary mb-2">250+</span>
+<span class="text-zinc-500 font-label uppercase tracking-widest text-sm">Active Members</span>
+<div class="mt-4 p-2 bg-primary/5 rounded-full">
+<span class="material-symbols-outlined text-primary" data-weight="fill">groups</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-10 rounded-[2rem] border border-outline-variant/15 flex flex-col items-center text-center">
+<span class="text-5xl font-headline font-black text-primary mb-2">8</span>
+<span class="text-zinc-500 font-label uppercase tracking-widest text-sm">Officers</span>
+<div class="mt-4 p-2 bg-primary/5 rounded-full">
+<span class="material-symbols-outlined text-primary" data-weight="fill">person</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-10 rounded-[2rem] border border-outline-variant/15 flex flex-col items-center text-center">
+<span class="text-5xl font-headline font-black text-primary mb-2">20+</span>
+<span class="text-zinc-500 font-label uppercase tracking-widest text-sm">Events</span>
+<div class="mt-4 p-2 bg-primary/5 rounded-full">
+<span class="material-symbols-outlined text-primary" data-weight="fill">event</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Mission Statement & Editorial Layout -->
+<section class="max-w-7xl mx-auto px-6 mb-32">
+<div class="flex flex-col lg:flex-row gap-20 items-center">
+<div class="lg:w-1/2 relative">
+<div class="relative z-10 rounded-[2rem] overflow-hidden shadow-2xl">
+<img alt="Collaborative meeting" class="w-full h-full object-cover" data-alt="Group of diverse university students working together with laptops and sticky notes in a modern, brightly lit library study room" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9SKFRsJgEApci3O8AQsgi8LjnhShVtZf_b7q6cSmn_cxQlvm5w7ur1TbH5vz8lRycIO6xhTEkX9ZXimSO7WJmgpzknmXk8Jx16zxII8ntcGo1OV6dxY9WS89bUozA5uZHydAy5aqmGFVilrIEKVwLDfO58MY9gAr9617r6irAq9f6MeYPKDr3tdcHPjUeO3DgtsRgtQrg_SJbBjQrHL7UYBysxXFnSaAgJNakx6mabdKoOcBk0Wt-HNTWf1sS4X6bl1HvvCXsojMT"/>
+</div>
+<div class="absolute -bottom-10 -right-10 w-48 h-48 bg-secondary rounded-[2rem] -z-10 opacity-20"></div>
+<div class="absolute -top-6 -left-6 px-6 py-4 bg-primary text-on-primary rounded-xl z-20 shadow-lg">
+<span class="text-sm font-label tracking-tighter">ESTABLISHED</span>
+<div class="text-2xl font-black font-headline">2014</div>
+</div>
+</div>
+<div class="lg:w-1/2">
+<span class="text-primary font-label font-bold uppercase tracking-widest text-sm mb-4 block">Our Mission</span>
+<h2 class="text-4xl md:text-5xl font-headline font-extrabold text-on-surface mb-8 leading-tight">
+                        Cultivating the Next Generation of <span class="text-primary underline decoration-secondary-container decoration-8 underline-offset-4">Digital Pioneers</span>.
+                    </h2>
+<p class="text-lg text-zinc-600 leading-relaxed mb-8">
+                        The Management Information Systems &amp; Business Analytics (MISBA) club is dedicated to professional development and technical literacy. We provide UMD students with the resources, network, and hands-on training required to excel in the rapidly evolving landscape of information technology and data science.
+                    </p>
+<div class="space-y-4">
+<div class="flex items-start gap-4">
+<div class="w-6 h-6 rounded-full bg-secondary-container flex items-center justify-center flex-shrink-0 mt-1">
+<span class="material-symbols-outlined text-on-secondary-fixed text-xs">check</span>
+</div>
+<p class="font-medium">Direct access to Fortune 500 recruitment sessions.</p>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-6 h-6 rounded-full bg-secondary-container flex items-center justify-center flex-shrink-0 mt-1">
+<span class="material-symbols-outlined text-on-secondary-fixed text-xs">check</span>
+</div>
+<p class="font-medium">Technical workshops in SQL, Python, and Tableau.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Highlighted Event (Bento Style) -->
+<section class="bg-surface-container-low py-24 mb-0">
+<div class="max-w-7xl mx-auto px-6">
+<div class="flex justify-between items-end mb-12">
+<div>
+<span class="text-primary font-label font-bold uppercase tracking-widest text-sm mb-2 block">Don't Miss Out</span>
+<h2 class="text-4xl font-headline font-extrabold">Next Flagship Event</h2>
+</div>
+<button class="hidden md:flex items-center gap-2 text-primary font-bold hover:gap-4 transition-all">
+                        All Events <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<div class="md:col-span-8 bg-surface-container-lowest rounded-[2rem] overflow-hidden group border border-outline-variant/15 p-1 flex flex-col md:flex-row">
+<div class="md:w-1/2 h-64 md:h-auto overflow-hidden rounded-[1.8rem]">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Professional tech conference speaker on stage with a large data visualization screen in the background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDR6PHkh_rOnkIa9bVvG0TYSOZYG2kyUNKc9MFtwEf-JfSEvc_YL8v-EUuOQuFm-Ce-ocfML2uPjrH1s_zf4HC1q4-LsqEnGwi3YfplozRUJ0GSfgNu_GiAAZAGlWGOEV_5Xr1QD9mfJ6-WPdfdeLNQzBCVakG2nEfe6ZTOi6bA9lmBh4EvmPRaLwQ1dQJDcv2sCXgLlAZnZsfKUQBt6LLQyMIOXvLJpneMKPLdkLE0VLD_zi3xDnngRyPmJc98oDGZmmaORGnFeGns"/>
+</div>
+<div class="md:w-1/2 p-8 flex flex-col justify-center">
+<div class="flex items-center gap-2 text-secondary mb-4">
+<span class="material-symbols-outlined text-sm">calendar_today</span>
+<span class="text-xs font-bold uppercase tracking-widest">October 24, 2024</span>
+</div>
+<h3 class="text-3xl font-headline font-bold mb-4">Annual Data Analytics Symposium</h3>
+<p class="text-zinc-500 mb-8">Join us for our largest event of the semester featuring guest speakers from Google, Deloitte, and Target.</p>
+<div class="mt-auto">
+<button class="bg-primary text-on-primary px-6 py-3 rounded-xl font-bold w-full md:w-auto">Secure Your Spot</button>
+</div>
+</div>
+</div>
+<div class="md:col-span-4 bg-primary text-on-primary rounded-[2.5rem] p-8 flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-white">location_on</span>
+</div>
+<h4 class="text-2xl font-headline font-bold mb-2">Location</h4>
+<p class="text-primary-fixed opacity-80">Kirby Student Center, Ballroom A</p>
+</div>
+<div class="mt-8 border-t border-white/10 pt-8">
+<div class="flex -space-x-4 mb-4">
+<div class="w-10 h-10 rounded-full border-2 border-primary bg-zinc-400 overflow-hidden">
+<img data-alt="Student headshot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_y7ZLN3bhmACTFrHkp6XEpw6Y9VMAk8At3ymHizYTjPPTrfn_XvjJjc0mUlIzmhEpWlnA5Z2fiMFN8BTjtTXlYMx5q_XmxWGBe5oLA4xhDZ9wWP7Oba21f3zHl170ybA1Mc9Jf_2BqMHEFMe__Nvms8tvZ_-LbjEqq_06ULgqxCagGTO7B6X5V0kFJn-4K7Aq0S23PIfIB6EZlhUVSCv-piavHkepTmOsGrjRjnvHs5iHqFyCekqJkJZKcyheKJQAUc0q3QqjTnqi"/>
+</div>
+<div class="w-10 h-10 rounded-full border-2 border-primary bg-zinc-400 overflow-hidden">
+<img data-alt="Student headshot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfeaREpGBWYwo6c6-jxm_c_Pr2p7znfxE7huLHVIIeKO1KV2Kfv4jk-Nfm_gxfHsomYKaMX36S78xFarYVDVyvtZ8VU_cxQ1dGQz7PH3DnecLDnNe4vnJJ9sMx0VZFbSG-dNVHHNnKUnd9fxsZYbTeDRnUOsSNeCNxf5ciqrZGZ9wTZt_aq2Z9dn2XcEySAHhbV9c0wCwWj8UG9CeFybaiLmTPNVi7pt4pulDWaHAKiCiC6YELBJDtMYo3cdVCrM3jTaOr65IQCvqi"/>
+</div>
+<div class="w-10 h-10 rounded-full border-2 border-primary bg-zinc-400 overflow-hidden">
+<img data-alt="Student headshot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXCO1mCTR6Ai99HkDSWXtBhfdVVjeLTWbR6gLrMG-iX3phuhjn4f_0XYtwhD1VFH_eVvH04pem_Gjz3hQaGZ9n69kMYgbqq2zC505FF2sqtu5vqXCV8IGLktqM-QWhERfGbO_bnnOqoM8RSmz8IiQJfru9b5wzkjeePlIOF8SQ7HdNTOkz8TlRed3o1vAKjjQDFperbQOFIMk3mjs2Px8r8KVWLkAytDThdgNvl0xXbmDTvDhWkjVHAbnJguJICgc8zRrxaMXZFeOB"/>
+</div>
+<div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-xs font-bold">+82</div>
+</div>
+<p class="text-sm font-medium">Join 85+ students already registered for this event.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-zinc-50 dark:bg-zinc-900 w-full border-t border-zinc-200/15 dark:border-zinc-800/15">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 py-16 w-full max-w-7xl mx-auto">
+<div class="mb-8 md:mb-0">
+<span class="font-manrope font-bold text-red-900 dark:text-red-500 text-2xl tracking-tighter">MISBA</span>
+<p class="font-inter text-sm text-zinc-500 dark:text-zinc-400 mt-2 max-w-xs">Connecting the leaders of tomorrow with the tools of today.</p>
+</div>
+<div class="flex flex-col md:flex-row gap-12 items-center">
+<div class="flex flex-col gap-3 items-center md:items-start">
+<span class="text-xs font-bold uppercase tracking-widest text-primary mb-1">Get in Touch</span>
+<a class="font-inter text-sm text-zinc-500 dark:text-zinc-400 hover:text-yellow-600 transition-opacity opacity-80 hover:opacity-100" href="mailto:DuluthMISBA@gmail.com">Email: DuluthMISBA@gmail.com</a>
+</div>
+<div class="flex flex-col gap-3 items-center md:items-start">
+<span class="text-xs font-bold uppercase tracking-widest text-primary mb-1">Follow Us</span>
+<div class="flex gap-6">
+<a class="font-inter text-sm text-zinc-500 dark:text-zinc-400 hover:text-yellow-600 transition-opacity opacity-80 hover:opacity-100" href="#">LinkedIn</a>
+<a class="font-inter text-sm text-zinc-500 dark:text-zinc-400 hover:text-yellow-600 transition-opacity opacity-80 hover:opacity-100" href="#">Instagram</a>
+</div>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-12 pb-12">
+<div class="border-t border-zinc-200/10 pt-8 flex flex-col md:flex-row justify-between items-center">
+<p class="font-inter text-sm text-zinc-500 dark:text-zinc-400">© 2024 MISBA. All rights reserved.</p>
+<div class="flex gap-4 mt-4 md:mt-0">
+<a class="text-xs text-zinc-400 hover:underline" href="#">Privacy Policy</a>
+<a class="text-xs text-zinc-400 hover:underline" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
